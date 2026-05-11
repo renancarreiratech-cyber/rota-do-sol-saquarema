@@ -1,0 +1,705 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rota do Sol Saquarema - Descubra o Paraíso</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Manifest -->
+    <link rel="manifest" href="./manifest.json">
+
+    <meta name="theme-color" content="#0f2235">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-lg">
+
+        <div class="container-fluid px-4">
+
+            <a class="navbar-brand d-flex align-items-center" href="#home">
+                <img src="img/logors.png" alt="Rota do Sol" height="40" class="me-2">
+                <span class="fw-bold">Rota do Sol Saquarema</span>
+            </a>
+
+            <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active"
+                            href="#home"
+                            data-i18n="home">
+
+                            Home
+
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="#categorias"
+                            data-i18n="categorias">
+
+                            Categorias
+
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="#destaque"
+                            data-i18n="destaque">
+
+                            Destaque
+
+                        </a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link"
+                            href="#contato"
+                            data-i18n="contato">
+
+                            Contato
+
+                        </a>
+                    </li>
+
+                    <!-- Dark Mode -->
+                    <li class="nav-item">
+
+                        <button
+                            class="btn btn-outline-light ms-2"
+                            id="btnModo"
+                            onclick="trocarModo()">
+
+                            <i class="fas fa-moon"></i>
+
+                        </button>
+
+                    </li>
+
+                    <!-- Idiomas -->
+                    <li class="nav-item d-flex align-items-center ms-2">
+
+                        <button
+                            class="btn btn-outline-light btn-sm me-1"
+                            onclick="mudarIdioma('pt')">
+
+                            🇧🇷
+
+                        </button>
+
+                        <button
+                            class="btn btn-outline-light btn-sm"
+                            onclick="mudarIdioma('en')">
+
+                            🇺🇸
+
+                        </button>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero-section">
+
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+
+            <h1 class="hero-title"
+                data-i18n="titulo">
+
+                Bem-vindo a Saquarema
+
+            </h1>
+
+            <p class="hero-subtitle"
+                data-i18n="subtitulo">
+
+                A Rota do Sol te convida a descobrir o paraíso
+
+            </p>
+
+            <button
+                class="btn btn-primary btn-lg"
+                onclick="document.getElementById('busca').focus()">
+
+                <i class="fas fa-search me-2"></i>
+
+                <span data-i18n="explorar">
+                    Explorar
+                </span>
+
+            </button>
+
+        </div>
+
+        <!-- Busca -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="busca"
+                class="form-control"
+                placeholder="Descubra Saquarema..."
+            >
+
+            <button class="btn btn-primary">
+                <i class="fas fa-search"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- MAIN -->
+    <main class="py-5">
+
+        <!-- Categorias -->
+        <section id="categorias" class="py-5 bg-light">
+
+            <div class="container">
+
+                <h2 class="text-center mb-5 fw-bold"
+                    data-i18n="categoriasTitulo">
+
+                    Categorias Turísticas
+
+                </h2>
+
+                <div class="row g-4">
+
+                    <div class="row g-4">
+                    <!-- Card Praias -->
+                    <div class="col-md-6 col-lg-4">
+                        <a href="pages/praias/praias.html" class="text-decoration-none">
+                            <div class="card-category shadow-sm" style="background-image: url('img/praias.jpg')">
+                                <div class="overlay-category"></div>
+                                <div class="category-content">
+                                    <i class="fas fa-water"></i>
+                                    <h3>Praias</h3>
+                                    <p>
+                                        Descubra as mais belas praias de Saquarema
+                                    </p>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+
+                    <!-- PONTOS -->
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="card-category shadow-sm"
+                            style="background-image: url('img/pontos.jpg')">
+
+                            <div class="overlay-category"></div>
+
+                            <div class="category-content">
+
+                                <i class="fas fa-landmark"></i>
+
+                                <h3 data-i18n="pontos">
+                                    Pontos Turísticos
+                                </h3>
+
+                                <p data-i18n="pontosTexto">
+                                    Visite os principais pontos de interesse
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- GASTRONOMIA -->
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="card-category shadow-sm"
+                            style="background-image: url('img/gastronomia.jpg')">
+
+                            <div class="overlay-category"></div>
+
+                            <div class="category-content">
+
+                                <i class="fas fa-utensils"></i>
+
+                                <h3 data-i18n="gastronomia">
+                                    Gastronomia
+                                </h3>
+
+                                <p data-i18n="gastronomiaTexto">
+                                    Sabores únicos da culinária local
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- EVENTOS -->
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="card-category shadow-sm"
+                            style="background-image: url('img/evento.jpg')">
+
+                            <div class="overlay-category"></div>
+
+                            <div class="category-content">
+
+                                <i class="fas fa-calendar-days"></i>
+
+                                <h3 data-i18n="eventos">
+                                    Eventos
+                                </h3>
+
+                                <p data-i18n="eventosTexto">
+                                    Acompanhe os eventos de Saquarema
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- ROTEIROS -->
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="card-category shadow-sm"
+                            style="background-image: url('img/roteiros.jpg')">
+
+                            <div class="overlay-category"></div>
+
+                            <div class="category-content">
+
+                                <i class="fas fa-map"></i>
+
+                                <h3 data-i18n="roteiros">
+                                    Roteiros
+                                </h3>
+
+                                <p data-i18n="roteirosTexto">
+                                    Roteiros planejados para sua jornada
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- HOSPEDAGEM -->
+                    <div class="col-md-6 col-lg-4">
+
+                        <div class="card-category shadow-sm"
+                            style="background-image: url('img/hospedagem.jpg')">
+
+                            <div class="overlay-category"></div>
+
+                            <div class="category-content">
+
+                                <i class="fas fa-bed"></i>
+
+                                <h3 data-i18n="hospedagem">
+                                    Hospedagem
+                                </h3>
+
+                                <p data-i18n="hospedagemTexto">
+                                    Acomodações para sua estadia confortável
+                                </p>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DESTAQUE -->
+        <section id="destaque" class="py-5">
+
+            <div class="container">
+
+                <h2 class="text-center mb-5 fw-bold"
+                    data-i18n="destaqueSemana">
+
+                    Destaque da Semana
+
+                </h2>
+
+                <div class="row align-items-center">
+
+                    <div class="col-lg-6 mb-4 mb-lg-0">
+
+                        <img
+                            src="img/itauna.jpg"
+                            alt="Praia de Itaúna"
+                            class="img-fluid rounded-3 shadow-lg">
+
+                    </div>
+
+                    <div class="col-lg-6 ps-lg-5">
+
+                        <h3 class="fw-bold mb-3">
+                            Praia de Itaúna
+                        </h3>
+
+                        <p class="text-muted mb-3">
+
+                            <i class="fas fa-map-marker-alt text-danger"></i>
+
+                            <span data-i18n="praia">
+                                Praia
+                            </span>
+
+                        </p>
+
+                        <p class="lead mb-4"
+                            data-i18n="textoItauna">
+
+                            Conheça uma das praias mais procuradas de Saquarema.
+                            Itaúna oferece uma experiência única com suas águas cristalinas
+                            e areia branca.
+
+                        </p>
+
+                        <a
+                            href="https://www.google.com/maps/dir/?api=1&destination=Praia+de+Itaúna+Saquarema+RJ"
+                            target="_blank"
+                            class="btn btn-primary btn-lg">
+
+                            <i class="fas fa-directions me-2"></i>
+
+                            <span data-i18n="rota">
+                                Ver Rota no Maps
+                            </span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+      <!-- FOOTER -->
+    <footer id="contato" class="bg-dark text-light py-5 mt-5">
+        <div class="container">
+            <div class="row mb-5">
+                <!-- Informações da Empresa -->
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="fw-bold mb-3">
+                        <img src="img/logors.png" alt="Rota do Sol" height="30" class="me-2">
+                        Rota do Sol Saquarema
+                    </h5>
+                    <p class="text-light small">
+                        Seu guia completo para descobrir o melhor de Saquarema. 
+                        Experiências inesquecíveis te esperam.
+                    </p>
+                    <div class="social-icons mt-3">
+                        <a href="#" class="text-light me-3 small"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-light me-3 small"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-light me-3 small"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-light small"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+
+                <!-- Links Rápidos -->
+                <div class="col-md-4 mb-4 mb-md-0">
+                    <h5 class="fw-bold mb-3">Links Rápidos</h5>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="#home" class="text-light text-decoration-none">Home</a></li>
+                        <li class="mb-2"><a href="#categorias" class="text-light text-decoration-none">Categorias</a></li>
+                        <li class="mb-2"><a href="#destaque" class="text-light text-decoration-none">Destaque</a></li>
+                        <li class="mb-2"><a href="#" class="text-light text-decoration-none">Sobre Nós</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contato -->
+                <div class="col-md-4">
+                    <h5 class="fw-bold mb-3">Contato</h5>
+                    <p class=" mb-2">
+                        <i class="fas fa-phone me-2"></i>+55 (21) 3000-0000
+                    </p>
+                    <p class=" mb-2">
+                        <i class="fas fa-envelope me-2"></i>contato@rotadosol.com.br
+                    </p>
+                    <p class=" mb-2">
+                        <i class="fas fa-map-marker-alt me-2"></i>Saquarema, RJ - Brasil
+                    </p>
+                </div>
+            </div>
+
+            <!-- Linha separadora -->
+            <hr class="bg-secondary my-4">
+
+            <!-- Copyright -->
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="text-muted small mb-0">
+                        &copy; 2026 Rota do Sol Saquarema. Todos os direitos reservados. 
+                        | <a href="#" class="text-light text-decoration-none small">Política de Privacidade</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- SCRIPT -->
+    <script>
+
+        // DARK MODE
+        function trocarModo() {
+
+            document.body.classList.toggle("dark");
+
+            const btn =
+                document.getElementById('btnModo');
+
+            if (document.body.classList.contains('dark')) {
+
+                btn.innerHTML =
+                    '<i class="fas fa-sun"></i>';
+
+                localStorage.setItem('mode', 'dark');
+
+            } else {
+
+                btn.innerHTML =
+                    '<i class="fas fa-moon"></i>';
+
+                localStorage.setItem('mode', 'light');
+
+            }
+        }
+
+        // LOAD
+        window.addEventListener('load', function () {
+
+            const modo =
+                localStorage.getItem('mode');
+
+            if (modo === 'dark') {
+
+                document.body.classList.add('dark');
+
+                document.getElementById('btnModo').innerHTML =
+                    '<i class="fas fa-sun"></i>';
+            }
+
+        });
+
+        // SERVICE WORKER
+        if ('serviceWorker' in navigator) {
+
+            window.addEventListener('load', () => {
+
+                navigator.serviceWorker
+                    .register('./sw.js')
+
+                    .then(registration => {
+
+                        console.log(
+                            'Service Worker registrado:',
+                            registration
+                        );
+
+                    })
+
+                    .catch(error => {
+
+                        console.error(
+                            'Erro:',
+                            error
+                        );
+
+                    });
+
+            });
+        }
+
+        // TRADUÇÕES
+        const traducoes = {
+
+            pt: {
+
+                home: "Home",
+                categorias: "Categorias",
+                destaque: "Destaque",
+                contato: "Contato",
+
+                titulo:
+                    "Bem-vindo a Saquarema",
+
+                subtitulo:
+                    "A Rota do Sol te convida a descobrir o paraíso",
+
+                explorar:
+                    "Explorar",
+
+                categoriasTitulo:
+                    "Categorias Turísticas",
+
+                praias:
+                    "Praias",
+
+                praiasTexto:
+                    "Descubra as mais belas praias de Saquarema",
+
+                pontos:
+                    "Pontos Turísticos",
+
+                pontosTexto:
+                    "Visite os principais pontos de interesse",
+
+                gastronomia:
+                    "Gastronomia",
+
+                gastronomiaTexto:
+                    "Sabores únicos da culinária local",
+
+                destaqueSemana:
+                    "Destaque da Semana",
+
+                praia:
+                    "Praia",
+
+                textoItauna:
+                    "Conheça uma das praias mais procuradas de Saquarema. Itaúna oferece uma experiência única com suas águas cristalinas e areia branca.",
+
+                rota:
+                    "Ver Rota no Maps",
+
+                footerTexto:
+                    "Seu guia completo para descobrir o melhor de Saquarema."
+
+            },
+
+            en: {
+
+                home: "Home",
+                categorias: "Categories",
+                destaque: "Highlights",
+                contato: "Contact",
+
+                titulo:
+                    "Welcome to Saquarema",
+
+                subtitulo:
+                    "Rota do Sol invites you to discover paradise",
+
+                explorar:
+                    "Explore",
+
+                categoriasTitulo:
+                    "Tourist Categories",
+
+                praias:
+                    "Beaches",
+
+                praiasTexto:
+                    "Discover the most beautiful beaches in Saquarema",
+
+                pontos:
+                    "Tourist Attractions",
+
+                pontosTexto:
+                    "Visit the main tourist attractions",
+
+                gastronomia:
+                    "Gastronomy",
+
+                gastronomiaTexto:
+                    "Unique flavors of local cuisine",
+
+                destaqueSemana:
+                    "Weekly Highlight",
+
+                praia:
+                    "Beach",
+
+                textoItauna:
+                    "Discover one of the most popular beaches in Saquarema. Itaúna offers a unique experience with crystal clear waters and white sand.",
+
+                rota:
+                    "View Route on Maps",
+
+                footerTexto:
+                    "Your complete guide to discovering the best of Saquarema."
+
+            }
+
+        };
+
+        // TROCAR IDIOMA
+        function mudarIdioma(idioma) {
+
+            document
+                .querySelectorAll('[data-i18n]')
+                .forEach(elemento => {
+
+                    const chave =
+                        elemento.getAttribute('data-i18n');
+
+                    if (traducoes[idioma][chave]) {
+
+                        elemento.innerHTML =
+                            traducoes[idioma][chave];
+
+                    }
+
+                });
+
+        }
+
+    </script>
+
+    <!-- APP -->
+    <script src="app.js"></script>
+
+</body>
+</html>

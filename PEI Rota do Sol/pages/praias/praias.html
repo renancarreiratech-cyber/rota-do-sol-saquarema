@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Praias - Rota do Sol Saquarema</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+        <!-- Manifest -->
+    <link rel="manifest" href="../../manifest.json">
+    <meta name="theme-color" content="#1f2a44">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <header>
+
+        <div class="logo">
+            <h2>Rota do Sol Saquarema</h2>
+        </div>
+
+        <nav>
+            <a href="../../index.html">Home</a>
+            <a href="#">Praias</a>
+            <a href="../hospedagem/hospedagem.html">Hospedagem</a>
+            <a href="../gastronomia/gastronomia.html">Gastronomia</a>
+        </nav>
+
+    </header>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <h1>Praias de Saquarema</h1>
+
+        <p>
+            Explore algumas das praias mais conhecidas da cidade.
+        </p>
+
+    </section>
+
+    <!-- CONTAINER -->
+
+    <main class="layout-praias">
+
+    <!-- CONTEÚDO DO SITE -->
+
+    <section class="conteudo-site">
+
+        <!-- PRAIA ITAÚNA -->
+
+        <section class="card-praia">
+
+            <img src="img/praia_itauna.jpg" alt="Praia de Itaúna">
+
+            <div class="conteudo">
+
+                <h2>Praia de Itaúna</h2>
+
+                <p>
+                    Conhecida internacionalmente pelo surf e pelas grandes ondas,
+                    Itaúna é uma das praias mais famosas de Saquarema.
+                </p>
+
+                <!-- BOTÕES -->
+
+                <div class="botoes">
+
+                    <!-- LOCALIZAÇÃO -->
+
+                    <a href="https://www.google.com/maps"
+                        target="_blank"
+                        class="btn-localizacao">
+
+                        Ver localização
+
+                    </a>
+
+                    <!-- FEEDBACK -->
+
+                    <button
+                        class="btn-feedback"
+                        onclick="abrirFeedback('feedback-itauna')">
+
+                        Feedbacks
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- PRAIA DA VILA -->
+
+        <section class="card-praia">
+
+            <img src="img/praia_vila.jpg" alt="Praia da Vila">
+
+            <div class="conteudo">
+
+                <h2>Praia da Vila</h2>
+
+                <p>
+                    Uma praia tranquila e muito procurada por famílias,
+                    perfeita para caminhadas e lazer.
+                </p>
+
+                <!-- BOTÕES -->
+
+                <div class="botoes">
+
+                    <!-- LOCALIZAÇÃO -->
+
+                    <a href="https://maps.app.goo.gl/"
+                        target="_blank"
+                        class="btn-localizacao">
+
+                        Ver localização
+
+                    </a>
+
+                    <!-- FEEDBACK -->
+
+                    <button
+                        class="btn-feedback"
+                        onclick="abrirFeedback('feedback-vila')">
+
+                        Feedbacks
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ÁREA DO SURFISTA -->
+
+        <section class="card-praia">
+
+            <img src="img/area_surfista.jpg" alt="Área do Surfista">
+
+            <div class="conteudo">
+
+                <h2>Área do Surfista</h2>
+
+                <p>
+                    Veja informações sobre clima,
+                    vento, ondas e condições do mar
+                    em Saquarema.
+                </p>
+
+                <div class="botoes">
+
+                    <button
+                        class="btn-feedback"
+                        onclick="abrirSurf()">
+
+                        Ver condições
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        </section>
+
+        <!-- ÁREA DE ANÚNCIOS -->
+
+        <aside class="anuncios-laterais">
+
+            <!-- EVENTO -->
+
+            <div class="card-anuncio">
+                <a href="https://www.instagram.com/vivazenexposaquarema/"
+                    target="_blank">
+
+                <img
+                    src="img/anunciantes/evento_vivazen.jpg"
+                    alt="Evento VivaZen">
+
+                <div class="conteudo-anuncio">
+
+                    <h3>Evento VivaZen</h3>
+
+                    <p>
+                        Evento especial em Saquarema.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- HOTEL -->
+
+            <div class="card-anuncio">
+                <a href="https://www.instagram.com/hotelmaasai/"
+                    target="_blank">
+
+                <img
+                    src="img/anunciantes/pousada_massai.jpg"
+                    alt="Pousada Massai">
+
+                <div class="conteudo-anuncio">
+
+                    <h3>Hotel Massai</h3>
+
+                    <p>
+                        Hospedagem próxima das praias.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- RESTAURANTE -->
+
+            <div class="card-anuncio">
+                <a href="https://www.instagram.com/barrinhabeachsaquarema/"
+                    target="_blank">
+
+                <img
+                    src="img/anunciantes/restaurante_barrinhabeach.jpg"
+                    alt="Barrinha Beach">
+
+                <div class="conteudo-anuncio">
+
+                    <h3>Barrinha Beach</h3>
+
+                    <p>
+                        Restaurante com vista para o mar.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </aside>
+
+        <!-- PAINEL SURFISTA -->
+
+        <div id="painel-surf" class="painel-feedback">
+
+            <h2>🌊 Área do Surfista</h2>
+
+            <p>
+                Acesse plataformas especializadas para acompanhar:
+            </p>
+
+            <br>
+
+            <a href="https://tempo.com/saquarema.htm" target="_blank">
+
+                <button class="btn-localizacao">
+
+                    🌦️ Previsão do Tempo
+
+                </button>
+
+            </a>
+
+            <br><br>
+
+            <a href="https://surfguru.com.br/previsao/brasil/rio-de-janeiro/saquarema/" target="_blank">
+
+                <button class="btn-feedback">
+
+                    🌊 Altura das Ondas
+
+                </button>
+
+            </a>
+
+            <br><br>
+
+            <a href="https://www.windguru.cz/122" target="_blank">
+
+                <button class="btn-localizacao">
+
+                    💨 Vento e Maré
+
+                </button>
+
+            </a>
+
+            <br><br>
+
+            <a href="https://waves.com.br" target="_blank">
+
+                <button class="btn-feedback">
+
+                    🏄 Portal de Surf
+
+                </button>
+
+            </a>
+
+            <br><br>
+
+            <button
+                class="btn-feedback"
+                onclick="fecharSurf()">
+
+                Fechar
+
+            </button>
+
+        </div>
+
+        </main>
+
+
+    <!-- FEEDBACK ITAÚNA -->
+
+    <div id="feedback-itauna" class="painel-feedback">
+
+        <div class="topo-feedback">
+
+            <h2>Praia de Itaúna</h2>
+
+            <button
+                class="btn-fechar"
+                onclick="abrirFeedback('feedback-itauna')">
+
+                X
+
+            </button>
+
+        </div>
+
+        <!-- NOTA -->
+
+        <div class="nota-geral">
+            <h3>⭐ 4.8 (128 avaliações)</h3>
+        </div>
+
+        <!-- FEEDBACK 1 -->
+
+        <div class="card-feedback">
+
+            <img
+                src="img/itauna_turista1.jpg"
+                alt="Turista">
+
+            <div class="texto-feedback">
+
+                <h4>Maria S.</h4>
+
+                <span>⭐⭐⭐⭐⭐</span>
+
+                <p>
+                    Praia perfeita para surf.
+                    Ondas constantes e visual incrível.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- FEEDBACK 2 -->
+
+        <div class="card-feedback">
+
+            <img
+                src="img/itauna_turista2.jpg"
+                alt="Turista">
+
+            <div class="texto-feedback">
+
+                <h4>Fernanda S.</h4>
+
+                <span>⭐⭐⭐⭐⭐</span>
+
+                <p>
+                    Lugar maravilhoso para relaxar
+                    e curtir o pôr do sol.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- NOVO FEEDBACK -->
+
+        <div class="novo-feedback">
+
+            <h3>Faça seu feedback</h3>
+
+            <textarea
+                placeholder="Escreva seu comentário..."></textarea>
+
+            <input type="file">
+
+            <br>
+
+            <button class="btn-enviar">
+                Enviar Feedback
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- FEEDBACK PRAIA DA VILA -->
+
+    <div id="feedback-vila" class="painel-feedback">
+
+        <div class="topo-feedback">
+
+            <h2>Praia da Vila</h2>
+
+            <button
+                class="btn-fechar"
+                onclick="abrirFeedback('feedback-vila')">
+
+                X
+
+            </button>
+
+        </div>
+
+        <!-- NOTA -->
+
+        <div class="nota-geral">
+            <h3>⭐ 4.6 (94 avaliações)</h3>
+        </div>
+
+        <!-- FEEDBACK 1 -->
+
+        <div class="card-feedback">
+
+            <img
+                src="img/vila_turista1.jpg"
+                alt="Turista">
+
+            <div class="texto-feedback">
+
+                <h4>Mariana S.</h4>
+
+                <span>⭐⭐⭐⭐⭐</span>
+
+                <p>
+                    Praia linda e muito tranquila.
+                    Ótima para caminhar e relaxar.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- FEEDBACK 2 -->
+
+        <div class="card-feedback">
+
+            <img
+                src="img/vila_turista2.jpg"
+                alt="Turista">
+
+            <div class="texto-feedback">
+
+                <h4>Lucas M.</h4>
+
+                <span>⭐⭐⭐⭐⭐</span>
+
+                <p>
+                    Lugar excelente para famílias
+                    e com um visual incrível.
+                </p>
+
+            </div>
+
+        </div>
+
+        <!-- NOVO FEEDBACK -->
+
+        <div class="novo-feedback">
+
+            <h3>Faça seu feedback</h3>
+
+            <textarea
+                placeholder="Escreva seu comentário..."></textarea>
+
+            <input type="file">
+
+            <br>
+
+            <button class="btn-enviar">
+                Enviar Feedback
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- BOTÃO MAPA -->
+
+    <div class="botao-mapa">
+
+        <a href="https://www.google.com/maps/search/praias+de+saquarema"
+            target="_blank">
+
+            Ver todas as praias no mapa
+
+        </a>
+
+    </div>
+
+    <!-- FOOTER -->
+
+    <footer id="contato">
+
+        <div class="footer-content container">
+
+            <!-- COLUNA 1 -->
+
+            <div class="footer-section">
+
+                <h3>🏖️ Rota do Sol Saquarema</h3>
+
+                <p>
+                    Seu guia completo para descobrir o melhor de Saquarema.
+                </p>
+
+                <div class="social-icons">
+
+                    <a href="#">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+
+                    <a href="#">
+                        <i class="fab fa-youtube"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- COLUNA 2 -->
+
+            <div class="footer-section">
+
+                <h3>Links Rápidos</h3>
+
+                <a href="../../index.html">Home</a>
+
+                <a href="../praias/praias.html">Praias</a>
+
+                <a href="../hospedagem/hospedagem.html">Hospedagem</a>
+
+                <a href="../gastronomia/gastronomia.html">Gastronomia</a>
+
+            </div>
+
+            <!-- COLUNA 3 -->
+
+            <div class="footer-section">
+
+                <h3>Contato</h3>
+
+                <p>📞 +55 (21) 3000-0000</p>
+
+                <p>✉️ contato@rotadosol.com.br</p>
+
+                <p>📍 Saquarema, RJ - Brasil</p>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER BOTTOM -->
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 - Rota do Sol Saquarema
+            </p>
+
+        </div>
+
+    </footer>
+
+    <!-- SCRIPT -->
+
+    <script>
+
+        function abrirFeedback(id) {
+
+            const painel = document.getElementById(id);
+
+            if (painel.style.display === "block") {
+                painel.style.display = "none";
+            } else {
+                painel.style.display = "block";
+            }
+
+        }
+
+    </script>
+    
+    <script>
+        if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('../../sw.js')
+        .then(() => console.log('Service Worker registrado'))
+        .catch(err => console.log('Erro:', err));
+        }
+    </script>
+    
+    <script>
+
+        function abrirSurf() {
+            document.getElementById("painel-surf").style.display = "block";
+        }
+
+        function fecharSurf() {
+            document.getElementById("painel-surf").style.display = "none";
+        }
+
+    </script>
+
+</body>
+
+</html>

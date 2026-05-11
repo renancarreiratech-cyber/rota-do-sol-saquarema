@@ -1,0 +1,21 @@
+ROTA_DO_SOL/
+│
+├── backend/
+│   ├── __pycache__/
+│   ├── models/
+│   │   ├── __init__.py
+│   │   ├── categorias.py
+│   │   ├── destaques.py
+│   │   ├── eventos.py
+│   │   └── hospedagens.py
+│   │
+│   ├── routes/
+│   ├── services/
+│   │
+│   ├── __init__.py
+│   ├── app.py
+│   ├── config.py
+│   └── db.py
+│
+└── (outros diretórios/arquivos do projeto, como o frontend)
+
