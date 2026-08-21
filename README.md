@@ -21,10 +21,10 @@ Integração com coordenadas geográficas.
 
 ## Como rodar o projeto
 
-##Clone o repositório:
+## Clone o repositório:
 git clone https://github.com/renancarreiratech-cyber/rota-do-sol-saquarema.git
 
-###Acesse a pasta do projeto:
+### Acesse a pasta do projeto:
 cd rota-do-sol-saquarema
 
 ### Instale as dependências:
