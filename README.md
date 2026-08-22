@@ -27,14 +27,14 @@ Integração com coordenadas geográficas.
 git clone https://github.com/renancarreiratech-cyber/rota-do-sol-saquarema.git
 
 ### Acesse a pasta do projeto:
-** Comando: ** cd rota-do-sol-saquarema
+**Comando:** cd rota-do-sol-saquarema
 
 ### Instale as dependências:
-** Comando: ** npm install
+**Comando:** npm install
 Configure as variáveis de ambiente (crie um arquivo .env com base no .env.example).
 
 ### Inicie o servidor:
-** Comando: ** npm start ou npm run dev
+**Comando:** npm start ou npm run dev
 
 ## Licença
 Este projeto está sob a licença MIT. Sinta-se à vontade para utilizar, modificar e distribuir conforme as diretrizes da licença.
