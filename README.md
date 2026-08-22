@@ -1,4 +1,4 @@
-# Rota do Sol Saquarema
+# *Rota do Sol Saquarema*
 Bem-vindo ao repositório oficial do projeto Rota do Sol Saquarema. Este projeto tem como objetivo centralizar e facilitar o acesso a informações sobre os principais pontos turísticos, rotas e cultura da cidade de Saquarema, RJ.
 
 ## Sobre o Projeto
