@@ -44,3 +44,5 @@ Sinta-se à vontade para abrir uma Issue ou enviar um Pull Request para melhoria
 
 ## Contexto Acadêmico
 Este projeto foi desenvolvido como parte do Projeto de Extensão Integrador (PEI), com o objetivo de aplicar conhecimentos de desenvolvimento de software na criação de uma solução voltada à valorização do turismo e da cultura local de Saquarema.
+## Público-alvo
+A aplicação foi pensada para moradores e visitantes que desejam conhecer melhor os pontos turísticos, culturais e de lazer de Saquarema de forma simples e organizada.
