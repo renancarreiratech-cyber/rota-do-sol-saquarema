@@ -41,3 +41,6 @@ Este projeto está sob a licença MIT. Sinta-se à vontade para utilizar, modifi
 
 ### Contribuição
 Sinta-se à vontade para abrir uma Issue ou enviar um Pull Request para melhorias no projeto!
+
+## Contexto Acadêmico
+Este projeto foi desenvolvido como parte do Projeto de Extensão Integrador (PEI), com o objetivo de aplicar conhecimentos de desenvolvimento de software na criação de uma solução voltada à valorização do turismo e da cultura local de Saquarema.
